@@ -1,0 +1,12 @@
+# Python
+__pycache__/
+*.pyc
+
+# Backup folders
+backup_app/
+
+# Virtual environment
+backend/venv/
+
+# Environment variables
+.env
